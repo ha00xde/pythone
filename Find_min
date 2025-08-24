@@ -1,0 +1,8 @@
+def find_min(lst):
+    if not lst:
+        return None, []  # Handle empty list
+
+    min_val = min(lst)  # Find the minimum value
+    indices = [i for i, val in enumerate(lst) if val == min_val]  # Collect indices where value == min
+
+    return min_val, indices
